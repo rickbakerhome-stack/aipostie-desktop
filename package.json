@@ -1,0 +1,29 @@
+{
+  "name": "aipostie-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "main": "electron/main.js",
+  "scripts": {
+    "dev": "concurrently --names \"vite,electron\" --prefix-colors \"bgBlue.bold,bgGreen.bold\" \"vite\" \"wait-on http://localhost:5173 && npx electron .\"",
+    "build": "vite build && electron-builder",
+    "electron": "npx electron ."
+  },
+  "dependencies": {
+    "date-fns": "^3.6.0",
+    "electron-updater": "^6.2.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^8.2.2",
+    "electron": "^32.2.0",
+    "electron-builder": "^24.13.3",
+    "postcss": "^8.4.41",
+    "tailwindcss": "^3.4.10",
+    "vite": "^5.4.3",
+    "wait-on": "^7.2.0"
+  }
+}
+
