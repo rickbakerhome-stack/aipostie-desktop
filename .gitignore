@@ -1,5 +1,9 @@
 node_modules/
 dist/
-node_modules/
-dist/
 electron/dist/
+*.log
+*.exe
+*.dll
+*.dylib
+*.zip
+*.7z
